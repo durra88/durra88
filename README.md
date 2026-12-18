@@ -68,13 +68,7 @@ Led enterprise apps: an insurance brokerage e-portal, an HR self-service platfor
 - Build RAG Applications, IBM
 - Develop Generative AI Applications, IBM
 
-## 📌 Featured projects
 
-> Replace these with your pinned repos. Aim for 3–6 projects, each with a clear README, a demo GIF, and setup steps.
-
-- 🔹 **[project-name](https://github.com/durra88/project-name)**: one line on what it does and the stack.
-- 🔹 **[project-name](https://github.com/durra88/project-name)**: one line on what it does and the stack.
-- 🔹 **[project-name](https://github.com/durra88/project-name)**: one line on what it does and the stack.
 
 ## 📊 GitHub stats
 
