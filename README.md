@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Aldardaa Hassan 👋</h1>
+<h1 align="center">Hi, I'm Aldardaa Gami 👋</h1>
 <h3 align="center">AI Engineer · Agentic Systems · LLM Applications · Flutter</h3>
 
 <p align="center">
